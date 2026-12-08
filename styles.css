@@ -706,6 +706,13 @@ h3 {
   white-space: nowrap;
 }
 
+.event-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
 .text-link {
   display: inline-block;
   margin-top: 0.9rem;
@@ -988,6 +995,22 @@ h3 {
   border-bottom: 1px solid var(--line);
 }
 
+.archive-list .with-attachment {
+  position: relative;
+}
+
+.archive-list .with-attachment > .entry-type {
+  position: absolute;
+  top: 1rem;
+  right: 0;
+}
+
+@media (min-width: 761px) {
+  .archive-list .with-attachment h2 {
+    padding-inline-end: 3rem;
+  }
+}
+
 .archive-list > li:last-child {
   border-bottom: 0;
 }
@@ -1157,6 +1180,10 @@ h3 {
   .archive-list li > .entry-date,
   .archive-list li > div {
     grid-column: 2;
+  }
+
+  .archive-list .with-attachment > .entry-date {
+    padding-inline-end: 3rem;
   }
 
   .archive-list time {
