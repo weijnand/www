@@ -601,6 +601,11 @@ h3 {
   object-fit: cover;
 }
 
+.item-thumbnail .thumbnail-jurix26 {
+  /* Match the WebP crop when the browser displays the original HDR portrait. */
+  object-position: center 68.75%;
+}
+
 .item-thumbnail .thumbnail-lawsnack {
   object-fit: contain;
   background: #c6d31a;
